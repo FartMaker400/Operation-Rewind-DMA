@@ -1,0 +1,10 @@
+Build/
+.vs/
+*.user
+*.pdb
+*.iobj
+*.ipdb
+imgui.ini
+crashlog.txt
+
+Source/lib/
